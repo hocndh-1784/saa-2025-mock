@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80" role="img" aria-label="PLACEHOLDER badge-touch-of-light 80x80">
+  <title>PLACEHOLDER badge-touch-of-light 80x80 (synthetic, not design artwork)</title>
+  <circle cx="40" cy="40" r="38" fill="#3a1d0b" stroke="#ffea9e" stroke-width="2"/>
+  <circle cx="40" cy="40" r="11" fill="#ffb454"/>
+  <path d="M40 15v8M40 57v8M15 40h8M57 40h8M22 22l6 6M52 52l6 6M58 22l-6 6M28 52l-6 6" stroke="#ffd9a0" stroke-width="4" stroke-linecap="round"/>
+</svg>

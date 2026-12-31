@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+.next/
+playwright-report/
+test-results/
+.takumi/session-state/
+.takumi/state/
+coverage/
+next-env.d.ts
+*.tsbuildinfo
+supabase/.temp/
+supabase/.branches/
+.claude/agent-memory/
+graphify-out/

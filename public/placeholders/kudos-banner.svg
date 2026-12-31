@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="500" viewBox="0 0 1120 500" role="img" aria-label="PLACEHOLDER kudos-banner 1120x500">
+  <title>PLACEHOLDER kudos-banner 1120x500 (synthetic, not design artwork)</title>
+  <defs><linearGradient id="background" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#061520"/><stop offset="1" stop-color="#283740"/></linearGradient></defs>
+  <rect width="1120" height="500" rx="0" fill="url(#background)" stroke="#96a3ad" stroke-opacity=".35" stroke-width="1" stroke-dasharray="8 6"/>
+  <g fill="#b9c3c9" opacity=".36" font-family="sans-serif" font-size="18" text-anchor="middle">
+    <text x="560" y="250" font-weight="600">PLACEHOLDER</text>
+    
+  </g>
+</svg>

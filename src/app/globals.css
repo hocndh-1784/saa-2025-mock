@@ -1,0 +1,42 @@
+@import "tailwindcss";
+@import "../styles/design-tokens.css";
+
+body {
+  margin: 0;
+  background-color: var(--saa-color-page-bg);
+  color: var(--saa-color-text-secondary-1);
+  font-family: var(--saa-font-family);
+  font-weight: var(--saa-font-weight-bold);
+}
+
+:where(a, button, [tabindex]):focus-visible {
+  outline: 2px solid var(--saa-color-text-primary-1);
+  outline-offset: 2px;
+}
+
+/* A control inside a scrolling row: an outline outside its box would be cut off. */
+.focus-ring-inside:focus-visible {
+  outline-offset: -2px;
+}
+
+.coming-soon-toast {
+  position: fixed;
+  bottom: 32px;
+  left: 50%;
+  z-index: 60;
+  max-width: calc(100vw - 32px);
+  translate: -50% 0;
+  border-radius: var(--saa-radius-8);
+  color: var(--saa-color-text-primary-1);
+  font-size: var(--saa-type-16-size);
+  line-height: var(--saa-type-16-line);
+  letter-spacing: var(--saa-type-16-tracking-label);
+  pointer-events: none;
+}
+
+/* The live region stays in the page while it is empty, so a reader hears the text when it arrives. */
+.coming-soon-toast:not(:empty) {
+  border: 1px solid var(--saa-color-border);
+  background-color: var(--saa-color-container-2);
+  padding: 12px 24px;
+}

@@ -1,0 +1,149 @@
+[
+  {
+    "screenId": "8PJQswPZmU",
+    "name": "Countdown - Prelaunch page",
+    "figmaNodeId": "2268:35127",
+    "itemCount": 5,
+    "specStatus": "done"
+  },
+  {
+    "screenId": "GzbNeVGJHz",
+    "name": "Login",
+    "figmaNodeId": "662:14387",
+    "itemCount": 8,
+    "specStatus": "done"
+  },
+  {
+    "screenId": "i87tDx10uM",
+    "name": "Homepage SAA",
+    "figmaNodeId": "2167:9026",
+    "itemCount": 46,
+    "specStatus": "done"
+  },
+  {
+    "screenId": "zFYDgyj_pD",
+    "name": "Hệ thống giải",
+    "figmaNodeId": "313:8436",
+    "itemCount": 23,
+    "specStatus": "done"
+  },
+  {
+    "screenId": "MaZUn5xHXZ",
+    "name": "Sun* Kudos - Live board",
+    "figmaNodeId": "2940:13431",
+    "itemCount": 64,
+    "specStatus": "done"
+  },
+  {
+    "screenId": "hUyaaugye2",
+    "name": "Dropdown-ngôn ngữ",
+    "figmaNodeId": "721:4942",
+    "itemCount": 3,
+    "specStatus": "done"
+  },
+  {
+    "screenId": "z4sCl3_Qtk",
+    "name": "Dropdown-profile",
+    "figmaNodeId": "721:5223",
+    "itemCount": 3,
+    "specStatus": "done"
+  },
+  {
+    "screenId": "54rekaCHG1",
+    "name": "Dropdown-profile Admin",
+    "figmaNodeId": "721:5277",
+    "itemCount": 4,
+    "specStatus": "done"
+  },
+  {
+    "screenId": "JWpsISMAaM",
+    "name": "Dropdown Hashtag filter",
+    "figmaNodeId": "721:5580",
+    "itemCount": 4,
+    "specStatus": "done"
+  },
+  {
+    "screenId": "WXK5AYB_rG",
+    "name": "Dropdown Phòng ban",
+    "figmaNodeId": "721:5684",
+    "itemCount": 4,
+    "specStatus": "done"
+  },
+  {
+    "screenId": "Bf5XiTE7AO",
+    "name": "Hover Avatar info user",
+    "figmaNodeId": "721:5827",
+    "itemCount": 2,
+    "specStatus": "in_progress"
+  },
+  {
+    "screenId": "ihQ26W78P2",
+    "name": "Viết Kudo",
+    "figmaNodeId": "520:11602",
+    "itemCount": 26,
+    "specStatus": "done"
+  },
+  {
+    "screenId": "OyDLDuSGEa",
+    "name": "Addlink Box",
+    "figmaNodeId": "1002:12917",
+    "itemCount": 10,
+    "specStatus": "done"
+  },
+  {
+    "screenId": "p9zO-c4a4x",
+    "name": "Dropdown list hashtag",
+    "figmaNodeId": "1002:13013",
+    "itemCount": 10,
+    "specStatus": "done"
+  },
+  {
+    "screenId": "J3-4YFIpMM",
+    "name": "Open secret box- chưa mở ",
+    "figmaNodeId": "1466:7676",
+    "itemCount": 4,
+    "specStatus": "done"
+  },
+  {
+    "screenId": "Sv7DFwBw1h",
+    "name": "Floating Action Button - phim nổi chức năng 2",
+    "figmaNodeId": "313:9139",
+    "itemCount": 3,
+    "specStatus": "done"
+  },
+  {
+    "screenId": "_hphd32jN2",
+    "name": "Floating Action Button - phim nổi chức năng",
+    "figmaNodeId": "313:9137",
+    "itemCount": 3,
+    "specStatus": "done"
+  },
+  {
+    "screenId": "b1Filzi9i6",
+    "name": "Thể lệ UPDATE",
+    "figmaNodeId": "3204:6051",
+    "itemCount": 4,
+    "specStatus": "done"
+  },
+  {
+    "screenId": "7zur22HAsh",
+    "name": "C_Filter",
+    "figmaNodeId": "1002:15394",
+    "itemCount": 6,
+    "specStatus": "none"
+  },
+  {
+    "screenId": "3FoIx6ALVb",
+    "name": "Profile bản thân",
+    "figmaNodeId": "362:5037",
+    "itemCount": 28,
+    "specStatus": "done"
+  },
+  {
+    "screenId": "6-1LRz3vqr",
+    "name": "Tất cả thông báo",
+    "figmaNodeId": "589:9132",
+    "itemCount": 13,
+    "specStatus": "none"
+  }
+]

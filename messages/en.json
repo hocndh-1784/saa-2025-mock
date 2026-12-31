@@ -1,0 +1,261 @@
+{
+  "_meta": {
+    "review": "unreviewed",
+    "note": "English copy is a working translation that no person has reviewed. It needs a human pass before any release. Award names, the navigation labels and the countdown labels are the same in both languages, as on the design.",
+    "provisional": "The strings under validation and errors are provisional project wording (D-131) that no approved spec gives. They need a review by the product owner before any release."
+  },
+  "common": {
+    "comingSoon": "Coming soon"
+  },
+  "login": {
+    "subtitle": "Start your journey with SAA 2025.",
+    "tagline": "Sign in to explore!",
+    "signInFailed": "Sign-in failed. Please try again.",
+    "copyright": "Copyright belongs to Sun* © 2025"
+  },
+  "shell": {
+    "primaryNav": "Main navigation",
+    "footerNav": "Footer navigation",
+    "aboutSaa": "About SAA 2025",
+    "awardsInformation": "Awards Information",
+    "sunKudos": "Sun* Kudos",
+    "generalStandards": "General standards",
+    "notifications": "Notifications",
+    "account": "Account",
+    "quickActions": "Quick actions",
+    "rules": "Rules",
+    "writeKudos": "Write KUDOS",
+    "closeQuickActions": "Cancel"
+  },
+  "kudosBlock": {
+    "caption": "Recognition movement",
+    "title": "Sun* Kudos",
+    "highlight": "NEW IN SAA 2025",
+    "body": "An activity for recognising and thanking colleagues, held for the first time for every Sunner. It starts in November 2025 and encourages people at Sun* to share words of recognition and thanks with their colleagues on the system announced by the organisers. The Heads Council will use these as a reference when choosing the award winners.",
+    "detail": "Details"
+  },
+  "home": {
+    "timeLabel": "Time:",
+    "eventDate": "26/12/2025",
+    "venueLabel": "Venue:",
+    "eventVenue": "Âu Cơ Art Center",
+    "livestream": "Broadcast live by livestream",
+    "aboutAwards": "ABOUT AWARDS",
+    "aboutKudos": "ABOUT KUDOS",
+    "story": {
+      "opening1": "Facing the storm of change of the AI era and ever higher demands from clients, Sun* has chosen to diversify its capabilities, not only to strive to be among the best in its field but to aim higher, to a place where every Sunner is a “problem-solver”, an expert in working out every problem and finding the answer to every question of a project, a client and society.",
+      "opening2": "Inspired by diverse capabilities, flexible growth and the spirit of digging deeper to break through in the AI era, “Root Further” was chosen as the official theme of the Sun* Annual Awards 2025 ceremony.",
+      "opening3": "Beyond its surface meaning, “Root Further” is the journey in which we keep reaching further and rooting stronger, touching the hidden “geological” layers in order to endure, rise and feed the passion for creating value that always burns in people at Sun*. Like roots that keep pushing into the ground and working through each layer of “sediment” to absorb what is finest, people at Sun* are “absorbing” nutrients from the era and from the challenges of the market to renew themselves every day, widen their capabilities and take firm root in the AI era, a wholly new “geological” layer that is complex and hard to predict, yet full of potential and opportunity.",
+      "quote": "“A tree with deep roots fears no storm”",
+      "quoteSource": "(English proverb)",
+      "closing1": "Before a storm, only trees with roots strong enough can stand firm. An organisation whose people trust their diverse capabilities, are ready to create and to take on challenges, and master change does not only stay steady through upheaval. It also uses every advantage and overcomes the challenges of its time. More than the name of a new chapter in the growth of the organisation, “Root Further” is a word of encouragement for each of us to dare to believe in ourselves, to dig deep and open up every potential, to break limits and to become the most versatile and excellent version of ourselves. In the AI era, diverse capabilities and the use of the strength of the times are the conditions for lasting.",
+      "closing2": "No one knows how many mysterious “geological” layers still lie deep in the “ground” of the technology industry and the modern market. We only know that once “Root Further” has become our root spirit, we will not be afraid. We will feel eager before any unknown region on the way forward, because we believe that those endless regions hold many wonders and chances to grow that are waiting for us."
+    },
+    "awardsCaption": "Sun* annual awards 2025",
+    "awardsTitle": "Award system",
+    "cardDetail": "Details",
+    "cardDescriptions": {
+      "top-talent": "Honouring the top individuals who excel in every respect"
+    }
+  },
+  "awards": {
+    "keyVisualAlt": "Keyvisual Sun* Annual Award 2025",
+    "caption": "Sun* Annual Awards 2025",
+    "title": "SAA 2025 award system",
+    "menuLabel": "Award list",
+    "quantityLabel": "Number of awards:",
+    "prizeLabel": "Award value:",
+    "or": "Or",
+    "units": {
+      "individual": "Individual",
+      "team": "Team",
+      "individual-or-team": "Individual or team"
+    },
+    "prizeNotes": {
+      "each": "for each award",
+      "individual": "for the individual award",
+      "team": "for the team award"
+    },
+    "descriptions": {
+      "top-talent": "The Top Talent award honours all-round excellent individuals who keep proving solid professional skill and outstanding performance, always deliver value beyond expectations and are highly rated by clients and teammates. Ready to take on any task the organisation gives them, they are a source of inspiration, lift motivation and have a positive influence on the whole team.",
+      "signature-2025-creator": "The Signature award honours an individual or a team that shows the spirit Sun* aims for in each period. In 2025 the Signature award honours the Creator, an individual or team with a proactive and sharp mindset who sees opportunity in challenge and leads in action. They are sensitive to problems, quick to identify them and to offer practical solutions, and bring clear value to the project, the client or the organisation. With a creative mindset and the “Creator” spirit of Sun*, they do not only respond well to change. They start improvements themselves and help shape a new standard for how people at Sun* create value."
+    }
+  },
+  "kudos": {
+    "bannerTitle": "The system for recognition and thanks",
+    "logoLabel": "Sun* Kudos",
+    "composePill": "Who would you like to thank and recognise today?",
+    "sectionCaption": "Sun* Annual Awards 2025",
+    "highlightTitle": "HIGHLIGHT KUDOS",
+    "allKudosTitle": "ALL KUDOS",
+    "hashtagFilter": "Hashtag",
+    "departmentFilter": "Department",
+    "noKudos": "There are no Kudos yet.",
+    "previousCard": "Previous Kudos",
+    "nextCard": "Next Kudos",
+    "loadingMore": "Loading more Kudos...",
+    "retry": "Try again",
+    "card": {
+      "anonymous": "Anonymous",
+      "copyLink": "Copy Link",
+      "viewDetail": "View details",
+      "attachment": "Attachment"
+    }
+  },
+  "spotlight": {
+    "caption": "Sun* Annual Awards 2025",
+    "title": "SPOTLIGHT BOARD",
+    "total": "{count} KUDOS",
+    "search": "Search",
+    "panZoom": "Pan/Zoom",
+    "canvasLabel": "Sunners who received Kudos",
+    "empty": "There are no Kudos yet.",
+    "loading": "Loading...",
+    "noMatch": "No matching Sunner found."
+  },
+  "kudosSidebar": {
+    "label": "Kudos statistics",
+    "stats": {
+      "kudosReceived": "Kudos you received:",
+      "kudosSent": "Kudos you sent:",
+      "heartsReceived": "Hearts you received:",
+      "boxesOpened": "Secret Boxes you opened:",
+      "boxesUnopened": "Unopened Secret Boxes:",
+      "openGift": "Open gift"
+    },
+    "giftListTitle": "10 LATEST SUNNERS TO RECEIVE A GIFT",
+    "starListTitle": "10 LATEST SUNNERS TO RANK UP",
+    "empty": "No data yet",
+    "starLevels": {
+      "level1": "1 star: the Sunner has received 10 Kudos and has started to spread warm energy to everyone around.",
+      "level2": "2 stars: the Sunner has received 20 Kudos and shows their influence through positive actions every day.",
+      "level3": "3 stars: the Sunner has received 50 Kudos and has become a model of recognition, sharing and the Sun* spirit."
+    }
+  },
+  "compose": {
+    "title": "Send thanks and recognition to your teammates",
+    "recipientLabel": "Recipient",
+    "recipientPlaceholder": "Search",
+    "titleLabel": "Title",
+    "titlePlaceholder": "Give your teammate a title",
+    "titleHelpExample": "Example: The person who motivates me.",
+    "titleHelpNote": "The title is shown as the heading of your Kudos.",
+    "toolbar": "Message formatting",
+    "bold": "Bold",
+    "italic": "Italic",
+    "strike": "Strikethrough",
+    "orderedList": "Numbered list",
+    "link": "Insert link",
+    "quote": "Quote",
+    "bodyLabel": "Message",
+    "bodyPlaceholder": "Write your thanks and recognition for your teammates here!",
+    "mentionHint": "You can type “@ + name” to mention another colleague",
+    "mentionList": "Colleagues to mention",
+    "hashtagLabel": "Hashtag",
+    "addHashtag": "+ Hashtag",
+    "limitOfFive": "Up to 5",
+    "hashtagList": "Hashtag",
+    "removeHashtag": "Remove hashtag {name}",
+    "imageLabel": "Image",
+    "addImage": "+ Image",
+    "thumbnail": "Attached image {position}",
+    "removeImage": "Remove image {position}",
+    "anonymous": "Send thanks and recognition anonymously",
+    "nickname": "Nickname",
+    "cancel": "Cancel",
+    "send": "Send",
+    "linkTitle": "Add link",
+    "linkText": "Text",
+    "linkUrl": "Link",
+    "linkSave": "Save"
+  },
+  "profile": {
+    "badgesTitle": "My icon collection",
+    "openSecretBox": "Open Secret Box",
+    "sectionCaption": "Sun* Annual Awards 2025",
+    "sectionTitle": "KUDOS",
+    "sentFilter": "Sent ({count})",
+    "hiddenChip": "Spam"
+  },
+  "rules": {
+    "title": "Rules",
+    "receiverHeading": "KUDOS RECEIVERS: HERO BADGES FOR POSITIVE INFLUENCE",
+    "receiverBody": "Depending on how many teammates send you Kudos, you earn the matching Hero badge, which is shown right next to your profile name",
+    "heroes": {
+      "new": {
+        "name": "New Hero",
+        "condition": "1-4 people have sent you Kudos",
+        "description": "Your journey of spreading good things begins: the first words of thanks and recognition have found you."
+      },
+      "rising": {
+        "name": "Rising Hero",
+        "condition": "5-9 people have sent you Kudos",
+        "description": "Your kindness and dedication are earning you a growing place in the hearts of your teammates."
+      },
+      "super": {
+        "name": "Super Hero",
+        "condition": "10–20 people have sent you Kudos",
+        "description": "You have become someone people trust and love, always ready to help and remembered by many teammates."
+      },
+      "legend": {
+        "name": "Legend Hero",
+        "condition": "More than 20 people have sent you Kudos",
+        "description": "You have become a legend, someone whose heart and actions leave a lasting mark on the team."
+      }
+    },
+    "senderHeading": "KUDOS SENDERS: COLLECT ALL 6 ICONS AND RECEIVE A MYSTERY GIFT",
+    "senderBody": "Every Kudos you send is posted on the system and receives ❤️ from the Sunner community. For every 5 ❤️ you can open 1 Secret Box, with a chance to receive one of the 6 exclusive SAA icons.",
+    "collectionNote": "Sunners who collect all 6 icons will receive a mystery gift from SAA 2025.",
+    "nationalHeading": "NATIONAL KUDOS",
+    "nationalBody": "The 5 Kudos with the most ❤️ across Sun* officially become National Kudos and receive a special gift from SAA 2025: Root Further.",
+    "close": "Close",
+    "writeKudos": "Write KUDOS"
+  },
+  "secretBox": {
+    "titleBefore": "DISCOVER YOUR SECRET BOX",
+    "titleAfter": "SECRET BOX OPENED",
+    "instructionBefore": "Click the box to open it",
+    "instructionAfter": "Click the box to open another one",
+    "unopenedCount": "Unopened Secret Boxes",
+    "box": "Secret Box",
+    "close": "Close"
+  },
+  "countdown": {
+    "title": "Event starts in"
+  },
+  "validation": {
+    "recipient_required": "Please choose a recipient.",
+    "unknown_recipient": "The recipient could not be found.",
+    "cannot_send_to_self": "You cannot send Kudos to yourself.",
+    "body_required": "Please enter a message.",
+    "body_too_long": "The message must be 5000 characters or fewer.",
+    "body_not_allowed": "The message contains formatting that is not supported.",
+    "title_too_long": "The title must be 100 characters or fewer.",
+    "nickname_too_long": "The nickname must be 50 characters or fewer.",
+    "hashtag_required": "Please choose at least 1 hashtag.",
+    "too_many_hashtags": "You can choose up to 5 hashtags.",
+    "unknown_hashtag": "The hashtag does not exist.",
+    "too_many_images": "You can attach up to 5 images.",
+    "anonymous_images_not_supported": "Anonymous Kudos do not support images yet.",
+    "image_path_not_owned": "The attached image is not valid. Please upload it again.",
+    "image_type_not_allowed": "Only PNG, JPEG or WebP images are supported.",
+    "image_too_large": "The image must be 5 MB or smaller.",
+    "image_empty": "The image file has no data.",
+    "link_text_required": "Please enter the link text.",
+    "link_text_too_long": "The link text must be 100 characters or fewer.",
+    "link_url_required": "Please enter a URL.",
+    "link_url_too_short": "The URL is too short.",
+    "link_url_too_long": "The URL must be 2048 characters or fewer.",
+    "link_url_invalid": "The URL is not valid. Only http and https addresses are accepted."
+  },
+  "errors": {
+    "not_signed_in": "Please sign in to continue.",
+    "profile_required": "Your account does not have a profile yet.",
+    "invalid_input": "The submitted data is not valid.",
+    "kudo_unavailable": "This Kudos could not be found.",
+    "cannot_heart_own_kudo": "You cannot give a heart to a Kudos you sent.",
+    "no_unopened_box": "You have no unopened Secret Box.",
+    "upload_failed": "The image upload failed. Please try again.",
+    "unexpected": "Something went wrong. Please try again."
+  }
+}

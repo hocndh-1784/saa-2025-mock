@@ -1,0 +1,79 @@
+/*
+ * Values read from MoMorph node styles. The source node of every token is
+ * listed in docs/design-tokens-source.md. Token names are this project's own.
+ */
+:root {
+  --saa-font-family: "Montserrat", sans-serif;
+  --saa-font-weight-bold: 700;
+
+  --saa-color-page-bg: #00101a;
+  --saa-color-header-bg: rgba(16, 20, 23, 0.8);
+  --saa-color-header-bg-login: rgba(11, 15, 18, 0.8);
+  --saa-color-text-primary-1: #ffea9e;
+  --saa-color-text-secondary-1: #ffffff;
+  --saa-color-text-secondary-2: #999999;
+  --saa-color-divider: #2e3940;
+  --saa-color-border: #998c5f;
+  --saa-color-button-primary-bg: #ffea9e;
+  --saa-color-button-primary-text: #00101a;
+  --saa-color-button-secondary-bg: rgba(255, 234, 158, 0.1);
+  --saa-color-container-2: #00070c;
+  --saa-color-menu-item-selected-bg: rgba(255, 234, 158, 0.2);
+  --saa-color-close-button-bg: #d4271d;
+  --saa-color-kudos-block-bg: #0f0f0f;
+  --saa-gradient-login-left: linear-gradient(90deg, #00101a 0%, #00101a 25.41%, rgba(0, 16, 26, 0) 100%);
+  --saa-gradient-login-bottom: linear-gradient(0deg, #00101a 22.48%, rgba(0, 19, 32, 0) 51.74%);
+  --saa-gradient-countdown-tile: linear-gradient(180deg, rgba(255, 255, 255, 0.5) 0%, rgba(255, 255, 255, 0.05) 100%);
+
+  --saa-type-57-size: 57px;
+  --saa-type-57-line: 64px;
+  --saa-type-57-tracking: -0.25px;
+  --saa-type-49-size: 49px;
+  --saa-type-36-size: 36px;
+  --saa-type-36-line: 44px;
+  --saa-type-28-size: 28px;
+  --saa-type-28-line: 36px;
+  --saa-type-24-size: 24px;
+  --saa-type-24-line: 32px;
+  --saa-type-22-size: 22px;
+  --saa-type-22-line: 28px;
+  --saa-type-20-size: 20px;
+  --saa-type-20-line: 32px;
+  --saa-type-20-line-login: 40px;
+  --saa-type-20-tracking-login: 0.5px;
+  --saa-type-16-size: 16px;
+  --saa-type-16-line: 24px;
+  --saa-type-16-tracking-body: 0.5px;
+  --saa-type-16-tracking-label: 0.15px;
+  --saa-type-14-size: 14px;
+  --saa-type-14-line: 20px;
+  --saa-type-14-tracking: 0.1px;
+  --saa-type-14-tracking-award-menu: 0.25px;
+
+  --saa-size-frame-width: 1440px;
+  --saa-size-content-width-homepage: 1224px;
+  --saa-size-footer-content-width: 1332px;
+  --saa-size-kudos-block-width: 1120px;
+  --saa-size-award-thumb: 336px;
+  --saa-size-award-menu-width: 178px;
+  --saa-space-page-gutter-fluid: clamp(16px, 10vw, 144px);
+  --saa-space-footer-padding-x-fluid: clamp(16px, 6.25vw, 90px);
+  --saa-size-content-width: 1152px;
+  --saa-size-header-height: 80px;
+  --saa-space-page-gutter: 144px;
+  --saa-space-page-padding-y: 96px;
+  --saa-space-section-gap: 120px;
+  --saa-space-header-padding-y: 12px;
+  --saa-space-footer-padding-y: 40px;
+  --saa-space-footer-padding-x: 90px;
+
+  --saa-radius-4: 4px;
+  --saa-radius-8: 8px;
+  --saa-radius-16: 16px;
+  --saa-radius-24: 24px;
+  --saa-radius-68: 68px;
+  --saa-radius-100: 100px;
+
+  --saa-shadow-award-thumb: 0 4px 4px 0 rgba(0, 0, 0, 0.25), 0 0 6px 0 #fae287;
+  --saa-shadow-selected-text: 0 4px 4px rgba(0, 0, 0, 0.25), 0 0 6px #fae287;
+}

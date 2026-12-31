@@ -1,0 +1,261 @@
+{
+  "_meta": {
+    "review": "source",
+    "note": "Tiếng Việt lấy nguyên văn từ spec và frame. Chỉ gồm các chuỗi đã có màn hình hoặc luồng dùng tới. Riêng nhãn của các nút chỉ có icon và tên vùng điều hướng trong nhóm shell là lựa chọn của dự án (D-66), không có trong spec.",
+    "provisional": "Các chuỗi trong nhóm validation và errors là câu chữ tạm của dự án (D-131), spec đã duyệt không có. Cần người phụ trách sản phẩm duyệt trước khi phát hành."
+  },
+  "common": {
+    "comingSoon": "Sắp ra mắt"
+  },
+  "login": {
+    "subtitle": "Bắt đầu hành trình của bạn cùng SAA 2025.",
+    "tagline": "Đăng nhập để khám phá!",
+    "signInFailed": "Đăng nhập không thành công. Vui lòng thử lại.",
+    "copyright": "Bản quyền thuộc về Sun* © 2025"
+  },
+  "shell": {
+    "primaryNav": "Điều hướng chính",
+    "footerNav": "Điều hướng cuối trang",
+    "aboutSaa": "About SAA 2025",
+    "awardsInformation": "Awards Information",
+    "sunKudos": "Sun* Kudos",
+    "generalStandards": "Tiêu chuẩn chung",
+    "notifications": "Thông báo",
+    "account": "Tài khoản",
+    "quickActions": "Thao tác nhanh",
+    "rules": "Thể lệ",
+    "writeKudos": "Viết KUDOS",
+    "closeQuickActions": "Hủy"
+  },
+  "kudosBlock": {
+    "caption": "Phong trào ghi nhận",
+    "title": "Sun* Kudos",
+    "highlight": "ĐIỂM MỚI CỦA SAA 2025",
+    "body": "Hoạt động ghi nhận và cảm ơn đồng nghiệp - lần đầu tiên được diễn ra dành cho tất cả Sunner. Hoạt động sẽ được triển khai vào tháng 11/2025, khuyến khích người Sun* chia sẻ những lời ghi nhận, cảm ơn đồng nghiệp trên hệ thống do BTC công bố. Đây sẽ là chất liệu để Hội đồng Heads tham khảo trong quá trình lựa chọn người đạt giải.",
+    "detail": "Chi tiết"
+  },
+  "home": {
+    "timeLabel": "Thời gian:",
+    "eventDate": "26/12/2025",
+    "venueLabel": "Địa điểm:",
+    "eventVenue": "Âu Cơ Art Center",
+    "livestream": "Tường thuật trực tiếp qua sóng Livestream",
+    "aboutAwards": "ABOUT AWARDS",
+    "aboutKudos": "ABOUT KUDOS",
+    "story": {
+      "opening1": "Đứng trước bối cảnh thay đổi như vũ bão của thời đại AI và yêu cầu ngày càng cao từ khách hàng, Sun* lựa chọn chiến lược đa dạng hóa năng lực để không chỉ nỗ lực trở thành tinh anh trong lĩnh vực của mình, mà còn hướng đến một cái đích cao hơn, nơi mọi Sunner đều là “problem-solver” - chuyên gia trong việc giải quyết mọi vấn đề, tìm lời giải cho mọi bài toán của dự án, khách hàng và xã hội.",
+      "opening2": "Lấy cảm hứng từ sự đa dạng năng lực, khả năng phát triển linh hoạt cùng tinh thần đào sâu để bứt phá trong kỷ nguyên AI, “Root Further” đã được chọn để trở thành chủ đề chính thức của Lễ trao giải Sun* Annual Awards 2025.",
+      "opening3": "Vượt ra khỏi nét nghĩa bề mặt, “Root Further” chính là hành trình chúng ta không ngừng vươn xa hơn, cắm rễ mạnh hơn, chạm đến những tầng “địa chất” ẩn sâu để tiếp tục tồn tại, vươn lên và nuôi dưỡng đam mê kiến tạo giá trị luôn cháy bỏng của người Sun*. Mượn hình ảnh bộ rễ liên tục đâm sâu vào lòng đất, mạnh mẽ len lỏi qua từng lớp “trầm tích” để thẩm thấu những gì tinh tuý nhất, người Sun* cũng đang “hấp thụ” dưỡng chất từ thời đại và những thử thách của thị trường để làm mới mình mỗi ngày, mở rộng năng lực và mạnh mẽ “bén rễ” vào kỷ nguyên AI - một tầng “địa chất” hoàn toàn mới, phức tạp và khó đoán, nhưng cũng hội tụ vô vàn tiềm năng cùng cơ hội.",
+      "quote": "“A tree with deep roots fears no storm”",
+      "quoteSource": "(Cây sâu bén rễ, bão giông chẳng nề - Ngạn ngữ Anh)",
+      "closing1": "Trước giông bão, chỉ những tán cây có bộ rễ đủ mạnh mới có thể trụ vững. Một tổ chức với những cá nhân tự tin vào năng lực đa dạng, sẵn sàng kiến tạo và đón nhận thử thách, làm chủ sự thay đổi là tổ chức không chỉ vững vàng trước biến động, mà còn khai thác được mọi lợi thế, chinh phục các thách thức của thời cuộc. Không đơn thuần là tên gọi của chương mới trên hành trình phát triển tổ chức, “Root Further” còn như một lời cổ vũ, động viên mỗi chúng ta hãy dám tin vào bản thân, dám đào sâu, khai mở mọi tiềm năng, dám phá bỏ giới hạn, dám trở thành phiên bản đa nhiệm và xuất sắc nhất của mình. Bởi trong thời đại AI, đa dạng năng lực và tận dụng sức mạnh thời cuộc chính là điều kiện tiên quyết để trường tồn.",
+      "closing2": "Không ai biết trước ẩn sâu trong “lòng đất” của ngành công nghệ và thị trường hiện đại còn biết bao tầng “địa chất” bí ẩn. Chỉ biết rằng khi “Root Further” đã trở thành tinh thần cội rễ, chúng ta sẽ không sợ hãi, mà càng thấy háo hức trước bất cứ vùng vô định nào trên hành trình tiến về phía trước. Vì ta luôn tin rằng, trong chính những miền vô tận đó, là bao điều kỳ diệu và cơ hội vươn mình đang chờ ta."
+    },
+    "awardsCaption": "Sun* annual awards 2025",
+    "awardsTitle": "Hệ thống giải thưởng",
+    "cardDetail": "Chi tiết",
+    "cardDescriptions": {
+      "top-talent": "Vinh danh top cá nhân xuất sắc trên mọi phương diện"
+    }
+  },
+  "awards": {
+    "keyVisualAlt": "Keyvisual Sun* Annual Award 2025",
+    "caption": "Sun* Annual Awards 2025",
+    "title": "Hệ thống giải thưởng SAA 2025",
+    "menuLabel": "Danh sách giải thưởng",
+    "quantityLabel": "Số lượng giải thưởng:",
+    "prizeLabel": "Giá trị giải thưởng:",
+    "or": "Hoặc",
+    "units": {
+      "individual": "Cá nhân",
+      "team": "Tập thể",
+      "individual-or-team": "Cá nhân hoặc tập thể"
+    },
+    "prizeNotes": {
+      "each": "cho mỗi giải thưởng",
+      "individual": "cho giải cá nhân",
+      "team": "cho giải tập thể"
+    },
+    "descriptions": {
+      "top-talent": "Giải thưởng Top Talent vinh danh những cá nhân xuất sắc toàn diện – những người không ngừng khẳng định năng lực chuyên môn vững vàng, hiệu suất công việc vượt trội, luôn mang lại giá trị vượt kỳ vọng, được đánh giá cao bởi khách hàng và đồng đội. Với tinh thần sẵn sàng nhận mọi nhiệm vụ tổ chức giao phó, họ luôn là nguồn cảm hứng, thúc đẩy động lực và tạo ảnh hưởng tích cực đến cả tập thể.",
+      "signature-2025-creator": "Giải thưởng Signature vinh danh cá nhân hoặc tập thể thể hiện tinh thần đặc trưng mà Sun* hướng tới trong từng thời kỳ. Trong năm 2025, giải thưởng Signature vinh danh Creator - cá nhân/tập thể mang tư duy chủ động và nhạy bén, luôn nhìn thấy cơ hội trong thách thức và tiên phong trong hành động. Họ là những người nhạy bén với vấn đề, nhanh chóng nhận diện và đưa ra những giải pháp thực tiễn, mang lại giá trị rõ rệt cho dự án, khách hàng hoặc tổ chức. Với tư duy kiến tạo và tinh thần “Creator” đặc trưng của Sun*, họ không chỉ phản ứng tích cực trước sự thay đổi mà còn chủ động tạo ra cải tiến, góp phần định hình chuẩn mực mới cho cách mà người Sun* tạo giá trị."
+    }
+  },
+  "kudos": {
+    "bannerTitle": "Hệ thống ghi nhận lời cảm ơn",
+    "logoLabel": "Sun* Kudos",
+    "composePill": "Hôm nay, bạn muốn gửi lời cảm ơn và ghi nhận đến ai?",
+    "sectionCaption": "Sun* Annual Awards 2025",
+    "highlightTitle": "HIGHLIGHT KUDOS",
+    "allKudosTitle": "ALL KUDOS",
+    "hashtagFilter": "Hashtag",
+    "departmentFilter": "Phòng ban",
+    "noKudos": "Hiện tại chưa có Kudos nào.",
+    "previousCard": "Kudos trước",
+    "nextCard": "Kudos tiếp theo",
+    "loadingMore": "Đang tải thêm Kudos...",
+    "retry": "Thử lại",
+    "card": {
+      "anonymous": "Ẩn danh",
+      "copyLink": "Copy Link",
+      "viewDetail": "Xem chi tiết",
+      "attachment": "Ảnh đính kèm"
+    }
+  },
+  "spotlight": {
+    "caption": "Sun* Annual Awards 2025",
+    "title": "SPOTLIGHT BOARD",
+    "total": "{count} KUDOS",
+    "search": "Tìm kiếm",
+    "panZoom": "Pan/Zoom",
+    "canvasLabel": "Sunner đã nhận Kudos",
+    "empty": "Hiện tại chưa có Kudos nào.",
+    "loading": "Đang tải...",
+    "noMatch": "Không tìm thấy Sunner phù hợp."
+  },
+  "kudosSidebar": {
+    "label": "Thống kê Kudos",
+    "stats": {
+      "kudosReceived": "Số Kudos bạn nhận được:",
+      "kudosSent": "Số Kudos bạn đã gửi:",
+      "heartsReceived": "Số tim bạn nhận được:",
+      "boxesOpened": "Số Secret Box bạn đã mở:",
+      "boxesUnopened": "Số Secret Box chưa mở:",
+      "openGift": "Mở quà"
+    },
+    "giftListTitle": "10 SUNNER NHẬN QUÀ MỚI NHẤT",
+    "starListTitle": "10 SUNNER CÓ SỰ THĂNG HẠNG MỚI NHẤT",
+    "empty": "Chưa có dữ liệu",
+    "starLevels": {
+      "level1": "1 hoa thị: Sunner đã nhận được 10 Kudos và bắt đầu lan tỏa năng lượng ấm áp đến mọi người xung quanh.",
+      "level2": "2 hoa thị: Sunner đã nhận được 20 Kudos và chứng minh sức ảnh hưởng của mình qua những hành động lan tỏa tích cực mỗi ngày.",
+      "level3": "3 hoa thị: Sunner đã nhận được 50 Kudos và trở thành hình mẫu của sự công nhận, sẻ chia và lan tỏa tinh thần Sun*."
+    }
+  },
+  "compose": {
+    "title": "Gửi lời cám ơn và ghi nhận đến đồng đội",
+    "recipientLabel": "Người nhận",
+    "recipientPlaceholder": "Tìm kiếm",
+    "titleLabel": "Danh hiệu",
+    "titlePlaceholder": "Dành tặng một danh hiệu cho đồng đội",
+    "titleHelpExample": "Ví dụ: Người truyền động lực cho tôi.",
+    "titleHelpNote": "Danh hiệu sẽ hiển thị làm tiêu đề Kudos của bạn.",
+    "toolbar": "Định dạng nội dung",
+    "bold": "In đậm",
+    "italic": "In nghiêng",
+    "strike": "Gạch ngang",
+    "orderedList": "Danh sách đánh số",
+    "link": "Chèn đường dẫn",
+    "quote": "Trích dẫn",
+    "bodyLabel": "Nội dung",
+    "bodyPlaceholder": "Hãy gửi gắm lời cám ơn và ghi nhận đến đồng đội tại đây nhé!",
+    "mentionHint": "Bạn có thể “@ + tên” để nhắc tới đồng nghiệp khác",
+    "mentionList": "Đồng nghiệp để nhắc tới",
+    "hashtagLabel": "Hashtag",
+    "addHashtag": "+ Hashtag",
+    "limitOfFive": "Tối đa 5",
+    "hashtagList": "Hashtag",
+    "removeHashtag": "Xóa hashtag {name}",
+    "imageLabel": "Image",
+    "addImage": "+ Image",
+    "thumbnail": "Ảnh đính kèm {position}",
+    "removeImage": "Xóa ảnh {position}",
+    "anonymous": "Gửi lời cám ơn và ghi nhận ẩn danh",
+    "nickname": "Biệt danh",
+    "cancel": "Hủy",
+    "send": "Gửi",
+    "linkTitle": "Thêm đường dẫn",
+    "linkText": "Text",
+    "linkUrl": "Link",
+    "linkSave": "Lưu"
+  },
+  "profile": {
+    "badgesTitle": "Bộ sưu tập icon của tôi",
+    "openSecretBox": "Mở Secret Box",
+    "sectionCaption": "Sun* Annual Awards 2025",
+    "sectionTitle": "KUDOS",
+    "sentFilter": "Đã gửi ({count})",
+    "hiddenChip": "Spam"
+  },
+  "rules": {
+    "title": "Thể lệ",
+    "receiverHeading": "NGƯỜI NHẬN KUDOS: HUY HIỆU HERO CHO NHỮNG ẢNH HƯỞNG TÍCH CỰC",
+    "receiverBody": "Dựa trên số lượng đồng đội gửi trao Kudos, bạn sẽ sở hữu Huy hiệu Hero tương ứng, được hiển thị trực tiếp cạnh tên profile",
+    "heroes": {
+      "new": {
+        "name": "New Hero",
+        "condition": "Có 1-4 người gửi Kudos cho bạn",
+        "description": "Hành trình lan tỏa điều tốt đẹp bắt đầu – những lời cảm ơn và ghi nhận đầu tiên đã tìm đến bạn."
+      },
+      "rising": {
+        "name": "Rising Hero",
+        "condition": "Có 5-9 người gửi Kudos cho bạn",
+        "description": "Hình ảnh bạn đang lớn dần trong trái tim đồng đội bằng sự tử tế và cống hiến của mình."
+      },
+      "super": {
+        "name": "Super Hero",
+        "condition": "Có 10–20 người gửi Kudos cho bạn",
+        "description": "Bạn đã trở thành biểu tượng được tin tưởng và yêu quý, người luôn sẵn sàng hỗ trợ và được nhiều đồng đội nhớ đến."
+      },
+      "legend": {
+        "name": "Legend Hero",
+        "condition": "Có hơn 20 người gửi Kudos cho bạn",
+        "description": "Bạn đã trở thành huyền thoại – người để lại dấu ấn khó quên trong tập thể bằng trái tim và hành động của mình."
+      }
+    },
+    "senderHeading": "NGƯỜI GỬI KUDOS: SƯU TẬP TRỌN BỘ 6 ICON, NHẬN NGAY PHẦN QUÀ BÍ ẨN",
+    "senderBody": "Mỗi lời Kudos bạn gửi sẽ được đăng tải trên hệ thống và nhận về những lượt ❤️ từ cộng đồng Sunner. Cứ mỗi 5 lượt ❤️, bạn sẽ được mở 1 Secret Box, với cơ hội nhận về một trong 6 icon độc quyền của SAA.",
+    "collectionNote": "Những Sunner thu thập trọn bộ 6 icon sẽ nhận về một phần quà bí ẩn từ SAA 2025.",
+    "nationalHeading": "KUDOS QUỐC DÂN",
+    "nationalBody": "5 Kudos nhận về nhiều ❤️ nhất toàn Sun* sẽ chính thức trở thành Kudos Quốc Dân và được trao phần quà đặc biệt từ SAA 2025: Root Further.",
+    "close": "Đóng",
+    "writeKudos": "Viết KUDOS"
+  },
+  "secretBox": {
+    "titleBefore": "KHÁM PHÁ SECRET BOX CỦA BẠN",
+    "titleAfter": "MỞ SECRET BOX THÀNH CÔNG",
+    "instructionBefore": "Click vào box để mở",
+    "instructionAfter": "Click vào box để tiếp tục mở",
+    "unopenedCount": "Secretbox chưa mở",
+    "box": "Secret Box",
+    "close": "Đóng"
+  },
+  "countdown": {
+    "title": "Sự kiện sẽ bắt đầu sau"
+  },
+  "validation": {
+    "recipient_required": "Vui lòng chọn người nhận.",
+    "unknown_recipient": "Không tìm thấy người nhận.",
+    "cannot_send_to_self": "Bạn không thể gửi Kudos cho chính mình.",
+    "body_required": "Vui lòng nhập nội dung.",
+    "body_too_long": "Nội dung không được vượt quá 5000 ký tự.",
+    "body_not_allowed": "Nội dung có định dạng không được hỗ trợ.",
+    "title_too_long": "Tiêu đề không được vượt quá 100 ký tự.",
+    "nickname_too_long": "Biệt danh không được vượt quá 50 ký tự.",
+    "hashtag_required": "Vui lòng chọn ít nhất 1 hashtag.",
+    "too_many_hashtags": "Chỉ được chọn tối đa 5 hashtag.",
+    "unknown_hashtag": "Hashtag không tồn tại.",
+    "too_many_images": "Chỉ được đính kèm tối đa 5 ảnh.",
+    "anonymous_images_not_supported": "Kudos ẩn danh chưa hỗ trợ đính kèm ảnh.",
+    "image_path_not_owned": "Ảnh đính kèm không hợp lệ. Vui lòng tải ảnh lên lại.",
+    "image_type_not_allowed": "Chỉ hỗ trợ ảnh PNG, JPEG hoặc WebP.",
+    "image_too_large": "Ảnh không được vượt quá 5 MB.",
+    "image_empty": "Tệp ảnh không có dữ liệu.",
+    "link_text_required": "Vui lòng nhập văn bản hiển thị.",
+    "link_text_too_long": "Văn bản hiển thị không được vượt quá 100 ký tự.",
+    "link_url_required": "Vui lòng nhập đường dẫn.",
+    "link_url_too_short": "Đường dẫn quá ngắn.",
+    "link_url_too_long": "Đường dẫn không được vượt quá 2048 ký tự.",
+    "link_url_invalid": "Đường dẫn không hợp lệ. Chỉ nhận địa chỉ http hoặc https."
+  },
+  "errors": {
+    "not_signed_in": "Vui lòng đăng nhập để tiếp tục.",
+    "profile_required": "Tài khoản của bạn chưa có hồ sơ.",
+    "invalid_input": "Dữ liệu gửi lên không hợp lệ.",
+    "kudo_unavailable": "Không tìm thấy Kudos này.",
+    "cannot_heart_own_kudo": "Bạn không thể thả tim Kudos do chính mình gửi.",
+    "no_unopened_box": "Bạn không còn Secret Box nào chưa mở.",
+    "upload_failed": "Tải ảnh lên không thành công. Vui lòng thử lại.",
+    "unexpected": "Đã có lỗi xảy ra. Vui lòng thử lại."
+  }
+}
